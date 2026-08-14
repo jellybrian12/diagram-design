@@ -1,4 +1,4 @@
-# Diagram Design
+# 다이어그램 디자인
 
 **Editorial diagrams your designer won't hate.**
 
